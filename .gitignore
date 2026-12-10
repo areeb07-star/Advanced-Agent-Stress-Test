@@ -1,0 +1,4 @@
+.env
+venv/
+approved_brief.txt
+__pycache__/
